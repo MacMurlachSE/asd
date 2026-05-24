@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Claude AI",
+	"Description": "Integrates Anthropic's Claude AI into Unreal Engine, providing AI-powered assistance for development, content generation, and runtime dialogue.",
+	"Category": "Artificial Intelligence",
+	"CreatedBy": "Anthropic Integration",
+	"CreatedByURL": "https://www.anthropic.com",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ClaudeAI",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "ClaudeAIEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
